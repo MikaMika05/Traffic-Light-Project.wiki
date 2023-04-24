@@ -1,6 +1,8 @@
 ![IMG_1529](https://user-images.githubusercontent.com/131679822/234017004-00e0d8d5-c63c-48c3-93e7-b77d6a823671.jpg)
+````
 
-`int red1 = 13;
+
+int red1 = 13;
 int red2 = 10;
 
 int yellow1 = 9;
@@ -92,4 +94,3 @@ digitalWrite(red2, HIGH);
   
 }
 
-`
