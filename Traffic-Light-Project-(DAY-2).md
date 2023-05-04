@@ -1,5 +1,7 @@
 ![image0](https://user-images.githubusercontent.com/131679795/234302409-eaba2da3-3b9f-40db-9e21-eca98bdec084.jpeg)
 
+**We began coding the LCD and set up the LEDs, wiring and resistors.**
+
 ````
 int red1 = 13;
 int red2 = 10;
