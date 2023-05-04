@@ -1,5 +1,7 @@
 ![IMG_1408](https://user-images.githubusercontent.com/131679795/234615710-f6fa5401-1b93-495b-b99f-7b3292bec19f.jpg)
 
+**We finished coding the LCD to read "STOP" and "WALK" when the proper LED is shining.**
+
 ````
 
 int red1 = 13;
