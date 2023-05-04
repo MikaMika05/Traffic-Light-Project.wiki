@@ -1,4 +1,7 @@
 ![IMG_1529](https://user-images.githubusercontent.com/131679822/234017004-00e0d8d5-c63c-48c3-93e7-b77d6a823671.jpg)
+
+**We were able to code the light sequence for the LEDs and we set up the LCD.**
+
 ````
 
 
@@ -93,4 +96,3 @@ digitalWrite(red2, HIGH);
   
   
 }
-
