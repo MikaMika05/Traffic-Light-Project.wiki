@@ -1,0 +1,2 @@
+![image0](https://user-images.githubusercontent.com/131679795/236477827-0bf9da10-497d-4d19-85c3-8ebf40e2ab4f.jpeg)
+**We were able to get the buzzer to beep alongside the countdown. And were able to make the button speed up the light sequence when pressed.**
